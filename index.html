@@ -2,7 +2,6 @@
 <section id="brand-health-diagnostic" style="font-family: 'Open Sans', sans-serif; color: #3D3935; background: #FFFFFF; padding: 100px 70px; max-width: 1280px; margin: 0 auto;">
   
   <style>
-    /* Scoped styles matching EBRAND design system */
     #brand-health-diagnostic * { box-sizing: border-box; margin: 0; padding: 0; }
     #brand-health-diagnostic {
       --primary: #BF0D3E;
@@ -11,8 +10,6 @@
       --text-light: #8B8886;
       --bg-light: #F5F5F4;
       --white: #FFFFFF;
-      --accent: #0C0C0C;
-      --gradient: linear-gradient(258deg, #EB4064 3.47%, #BF0D3E 77.36%);
       --radius: 5px;
       --shadow: 0 4px 24px rgba(0,0,0,0.06);
       --shadow-hover: 0 8px 32px rgba(0,0,0,0.10);
@@ -20,7 +17,6 @@
     }
     #brand-health-diagnostic .container { max-width: 1080px; margin: 0 auto; }
 
-    /* Typography */
     #brand-health-diagnostic h2 { font-size: 40px; font-weight: 700; line-height: 48px; color: var(--text); margin-bottom: 16px; }
     #brand-health-diagnostic .subheadline { font-size: 16px; font-weight: 400; line-height: 28px; color: var(--text-light); margin-bottom: 80px; max-width: 680px; }
     #brand-health-diagnostic h3 { font-size: 20px; font-weight: 600; line-height: 32px; color: var(--text); }
@@ -62,26 +58,19 @@
     #brand-health-diagnostic .severity-btn.selected-low { background: #E8F5E9; border-color: #4CAF50; color: #2E7D32; }
     #brand-health-diagnostic .severity-btn.selected-medium { background: #FFF3E0; border-color: #FF9800; color: #E65100; }
     #brand-health-diagnostic .severity-btn.selected-high { background: #FFEBEE; border-color: #F44336; color: #C62828; }
-    #brand-health-diagnostic .assess-actions { text-align: right; margin-top: 16px; }
-    #brand-health-diagnostic .btn-primary { background: var(--gradient); color: var(--white); border: none; padding: 14px 28px; border-radius: var(--radius); font-family: 'Open Sans', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: var(--transition); display: inline-block; text-decoration: none; }
-    #brand-health-diagnostic .btn-primary:hover { background: linear-gradient(180deg, #A70B37 0%, #A70B37 100%); }
-    #brand-health-diagnostic .btn-secondary { background: var(--white); color: #3D3935; border: 1.5px solid #D1CFCD; padding: 14px 28px; border-radius: var(--radius); font-family: 'Open Sans', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: var(--transition); }
-    #brand-health-diagnostic .btn-secondary:hover { border-color: #3D3935; background: #F5F5F4; }
 
-    /* Results Panel */
+    /* Buttons */
+    #brand-health-diagnostic .btn-primary { background: linear-gradient(258deg, #EB4064 3.47%, #BF0D3E 77.36%); color: var(--white); border: none; padding: 14px 28px; border-radius: var(--radius); font-family: 'Open Sans', sans-serif; font-size: 16px; font-weight: 600; cursor: pointer; transition: var(--transition); display: inline-block; text-decoration: none; }
+    #brand-health-diagnostic .btn-primary:hover { background: linear-gradient(180deg, #A70B37 0%, #A70B37 100%); }
+
+    /* Results */
     #brand-health-diagnostic .results-panel { display: none; text-align: center; padding: 48px 36px; background: var(--bg-light); border-radius: 8px; margin-bottom: 40px; }
     #brand-health-diagnostic .results-panel.visible { display: block; animation: fadeSlideIn 0.5s ease; }
-    #brand-health-diagnostic .score-circle { width: 160px; height: 160px; border-radius: 50%; background: var(--white); box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; flex-direction: column; position: relative; }
-    #brand-health-diagnostic .score-number { font-size: 48px; font-weight: 700; color: var(--primary); line-height: 1; }
-    #brand-health-diagnostic .score-label { font-size: 14px; font-weight: 600; color: #8B8886; text-transform: uppercase; letter-spacing: 1px; }
+    #brand-health-diagnostic .score-number { font-size: 48px; font-weight: 700; color: var(--primary); }
     #brand-health-diagnostic .score-bar { height: 8px; background: #E8E6E4; border-radius: 4px; margin: 24px auto; max-width: 400px; overflow: hidden; }
     #brand-health-diagnostic .score-bar-fill { height: 100%; border-radius: 4px; transition: width 1s ease; }
-    #brand-health-diagnostic .score-bar-fill.low { background: #4CAF50; }
-    #brand-health-diagnostic .score-bar-fill.medium { background: #FF9800; }
-    #brand-health-diagnostic .score-bar-fill.high-risk { background: #F44336; }
-    #brand-health-diagnostic .recommendation { font-size: 16px; font-weight: 400; line-height: 28px; color: #3D3935; max-width: 560px; margin: 0 auto 24px; }
 
-    /* CTA Form */
+    /* Form */
     #brand-health-diagnostic .cta-form { display: none; background: var(--white); border: 1.5px solid #E8E6E4; border-radius: 8px; padding: 40px 36px; margin-top: 24px; box-shadow: var(--shadow); }
     #brand-health-diagnostic .cta-form.visible { display: block; animation: fadeSlideIn 0.4s ease; }
     #brand-health-diagnostic .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
@@ -95,7 +84,6 @@
     #brand-health-diagnostic .form-error { color: #F44336; font-size: 12px; margin-top: 4px; display: none; }
     #brand-health-diagnostic .form-success { display: none; text-align: center; padding: 24px; background: #E8F5E9; border-radius: var(--radius); color: #2E7D32; font-weight: 600; }
 
-    /* Responsive */
     @media (max-width: 1180px) {
       #brand-health-diagnostic { padding: 64px 35px; }
       #brand-health-diagnostic h2 { font-size: 30px; line-height: 42px; }
@@ -106,22 +94,16 @@
       #brand-health-diagnostic .diagnostic-grid { grid-template-columns: 1fr; gap: 16px; }
       #brand-health-diagnostic .form-row { grid-template-columns: 1fr; }
       #brand-health-diagnostic .question-item { flex-direction: column; align-items: flex-start; }
-      #brand-health-diagnostic .severity-group { width: 100%; justify-content: flex-start; }
-      #brand-health-diagnostic .assessment-panel { padding: 24px 20px; }
-      #brand-health-diagnostic .results-panel { padding: 32px 20px; }
-      #brand-health-diagnostic .cta-form { padding: 24px 20px; }
       #brand-health-diagnostic .subheadline { margin-bottom: 48px; }
     }
   </style>
 
   <div class="container">
-    <!-- Headline -->
     <h2>Brand Health Diagnostic</h2>
     <p class="subheadline">Assess your organization's digital risk posture across four critical dimensions. Identify vulnerabilities before they become threats.</p>
 
-    <!-- 2x2 Grid -->
     <div class="diagnostic-grid" id="diagnosticGrid">
-      <div class="diag-card" data-pillar="1" onclick="openAssessment(1)">
+      <div class="diag-card" data-pillar="1">
         <div class="icon-wrapper icon-d1">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
         </div>
@@ -129,23 +111,23 @@
         <p class="card-desc">Secure your DNS, domain portfolio, and technical infrastructure against hijacking and misconfiguration.</p>
         <span class="status-indicator status-pending" id="status1"><span class="dot dot-gray"></span> PENDING</span>
       </div>
-      <div class="diag-card" data-pillar="2" onclick="openAssessment(2)">
+      <div class="diag-card" data-pillar="2">
         <div class="icon-wrapper icon-d2">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><rect x="8" y="8" width="6" height="6" rx="1" transform="rotate(15 11 11)"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
         </div>
         <h4>Marketplace &amp; Counterfeit Exposure</h4>
         <p class="card-desc">Detect unauthorized sellers, counterfeit listings, and grey market activity across global marketplaces.</p>
         <span class="status-indicator status-pending" id="status2"><span class="dot dot-gray"></span> PENDING</span>
       </div>
-      <div class="diag-card" data-pillar="3" onclick="openAssessment(3)">
+      <div class="diag-card" data-pillar="3">
         <div class="icon-wrapper icon-d3">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M17 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M7 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M12 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M7 16l5-3"/><path d="M12 8l5 3"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M12 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M7 16l5-3"/><path d="M12 8l5 3"/></svg>
         </div>
         <h4>Social &amp; Impersonation Risks</h4>
         <p class="card-desc">Identify fake profiles, executive impersonation, and phishing campaigns targeting your brand on social platforms.</p>
         <span class="status-indicator status-pending" id="status3"><span class="dot dot-gray"></span> PENDING</span>
       </div>
-      <div class="diag-card" data-pillar="4" onclick="openAssessment(4)">
+      <div class="diag-card" data-pillar="4">
         <div class="icon-wrapper icon-d4">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
         </div>
@@ -155,35 +137,29 @@
       </div>
     </div>
 
-    <!-- Assessment Panel -->
     <div class="assessment-panel" id="assessmentPanel">
       <div class="panel-header">
-        <h3 id="panelTitle">Domain &amp; Infrastructure Integrity</h3>
-        <button class="close-btn" onclick="closeAssessment()" aria-label="Close assessment">✕</button>
+        <h3 id="panelTitle"></h3>
+        <button class="close-btn" id="closeAssessmentBtn" aria-label="Close">✕</button>
       </div>
       <div id="questionsContainer"></div>
-      <div class="assess-actions">
-        <button class="btn-primary" onclick="submitPillar()">Submit Assessment</button>
+      <div class="assess-actions" style="text-align:right;margin-top:16px;">
+        <button class="btn-primary" id="submitPillarBtn">Submit Assessment</button>
       </div>
     </div>
 
-    <!-- Results Panel -->
     <div class="results-panel" id="resultsPanel">
       <h3>Your Brand Health Score</h3>
-      <div class="score-circle">
-        <span class="score-number" id="scoreNumber">--</span>
-        <span class="score-label">out of 100</span>
-      </div>
-      <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width: 0%;"></div></div>
-      <p class="recommendation" id="recommendationText"></p>
-      <button class="btn-primary" onclick="showCTA()">Turn This Diagnostic Into a Full Action Plan</button>
+      <div class="score-number" id="scoreNumber">--</div>
+      <div class="score-bar"><div class="score-bar-fill" id="scoreBar" style="width:0%"></div></div>
+      <p id="recommendationText" style="font-size:16px;line-height:28px;max-width:560px;margin:0 auto 24px;"></p>
+      <button class="btn-primary" id="showCtaBtn">Turn This Diagnostic Into a Full Action Plan</button>
     </div>
 
-    <!-- CTA Form -->
     <div class="cta-form" id="ctaForm">
-      <h4 style="margin-bottom: 8px;">Book a Strategy Review</h4>
-      <p style="font-size: 14px; color: #8B8886; margin-bottom: 24px;">Complete this form and our brand protection specialists will prepare a customized action plan for your organization.</p>
-      <form id="strategyForm" onsubmit="handleFormSubmit(event)" novalidate>
+      <h4 style="margin-bottom:8px;">Book a Strategy Review</h4>
+      <p style="font-size:14px;color:#8B8886;margin-bottom:24px;">Complete this form and our brand protection specialists will prepare a customized action plan for your organization.</p>
+      <form id="strategyForm" novalidate>
         <div class="form-row">
           <div class="form-group">
             <label for="fullName">Full Name *</label>
@@ -212,20 +188,14 @@
           <textarea id="message" required placeholder="Tell us about your brand protection challenges..."></textarea>
           <span class="form-error" id="messageError">Please describe your main concerns.</span>
         </div>
-        <button type="submit" class="btn-primary" style="width: 100%;">Send &amp; Schedule Strategy Review</button>
+        <button type="submit" class="btn-primary" style="width:100%;">Send &amp; Schedule Strategy Review</button>
       </form>
       <div class="form-success" id="formSuccess">✔ Your request has been submitted. A brand protection specialist will contact you within 24 hours to schedule your strategy review.</div>
-    </div>
-
-    <!-- Final CTA -->
-    <div style="text-align: center; margin-top: 48px;" id="finalCTA" class="visible">
-      <p style="font-size: 16px; color: #8B8886; margin-bottom: 8px;">Complete all four pillars for a comprehensive Brand Health Score</p>
     </div>
   </div>
 
   <script>
     (function() {
-      // Pillar data
       const pillars = {
         1: {
           title: 'Domain & Infrastructure Integrity',
@@ -269,224 +239,194 @@
         }
       };
 
-      let currentPillar = null;
-      let pillarScores = { 1: null, 2: null, 3: null, 4: null };
-      let pillarSelections = { 1: null, 2: null, 3: null, 4: null };
+      var currentPillar = null;
+      var pillarScores = { 1: null, 2: null, 3: null, 4: null };
+      var pillarSelections = { 1: {}, 2: {}, 3: {}, 4: {} };
 
-      window.openAssessment = function(pillarId) {
+      // Cache DOM refs
+      var assessmentPanel = document.getElementById('assessmentPanel');
+      var panelTitle = document.getElementById('panelTitle');
+      var questionsContainer = document.getElementById('questionsContainer');
+      var resultsPanel = document.getElementById('resultsPanel');
+      var ctaForm = document.getElementById('ctaForm');
+      var scoreNumber = document.getElementById('scoreNumber');
+      var scoreBar = document.getElementById('scoreBar');
+      var recommendationText = document.getElementById('recommendationText');
+
+      function openAssessment(pillarId) {
         currentPillar = pillarId;
-        const data = pillars[pillarId];
-        const panel = document.getElementById('assessmentPanel');
-        const panelTitle = document.getElementById('panelTitle');
-        const questionsContainer = document.getElementById('questionsContainer');
+        var data = pillars[pillarId];
         
-        // Remove active class from all cards, set on current
-        document.querySelectorAll('.diag-card').forEach(c => c.classList.remove('active'));
-        document.querySelector(`.diag-card[data-pillar="${pillarId}"]`).classList.add('active');
+        document.querySelectorAll('.diag-card').forEach(function(c) { c.classList.remove('active'); });
+        var card = document.querySelector('.diag-card[data-pillar="' + pillarId + '"]');
+        if (card) card.classList.add('active');
         
-        // Update status indicator
-        const statusEl = document.getElementById('status' + pillarId);
+        var statusEl = document.getElementById('status' + pillarId);
         statusEl.className = 'status-indicator status-inprogress';
         statusEl.innerHTML = '<span class="dot dot-orange"></span> IN PROGRESS';
         
         panelTitle.textContent = data.title;
         
-        // Build questions HTML
-        questionsContainer.innerHTML = data.questions.map((q, i) => {
-          const saved = pillarSelections[pillarId] ? pillarSelections[pillarId][i] : null;
-          return `
-            <div class="question-item">
-              <span class="q-text">${q}</span>
-              <div class="severity-group">
-                <button class="severity-btn ${saved === 'low' ? 'selected-low' : ''}" onclick="selectSeverity(this, ${pillarId}, ${i}, 'low')">Low Risk</button>
-                <button class="severity-btn ${saved === 'medium' ? 'selected-medium' : ''}" onclick="selectSeverity(this, ${pillarId}, ${i}, 'medium')">Medium Risk</button>
-                <button class="severity-btn ${saved === 'high' ? 'selected-high' : ''}" onclick="selectSeverity(this, ${pillarId}, ${i}, 'high')">High Risk</button>
-              </div>
-            </div>
-          `;
+        var saved = pillarSelections[pillarId] || {};
+        questionsContainer.innerHTML = data.questions.map(function(q, i) {
+          var sel = saved[i] || '';
+          return '<div class="question-item">' +
+            '<span class="q-text">' + q + '</span>' +
+            '<div class="severity-group">' +
+              '<button class="severity-btn' + (sel === 'low' ? ' selected-low' : '') + '" data-pillar="' + pillarId + '" data-q="' + i + '" data-val="low">Low Risk</button>' +
+              '<button class="severity-btn' + (sel === 'medium' ? ' selected-medium' : '') + '" data-pillar="' + pillarId + '" data-q="' + i + '" data-val="medium">Medium Risk</button>' +
+              '<button class="severity-btn' + (sel === 'high' ? ' selected-high' : '') + '" data-pillar="' + pillarId + '" data-q="' + i + '" data-val="high">High Risk</button>' +
+            '</div>' +
+          '</div>';
         }).join('');
         
-        panel.classList.add('visible');
-        panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      };
+        assessmentPanel.classList.add('visible');
+        assessmentPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
 
-      window.closeAssessment = function() {
-        document.getElementById('assessmentPanel').classList.remove('visible');
-        document.querySelectorAll('.diag-card').forEach(c => c.classList.remove('active'));
+      function closeAssessment() {
+        assessmentPanel.classList.remove('visible');
+        document.querySelectorAll('.diag-card').forEach(function(c) { c.classList.remove('active'); });
         if (currentPillar && pillarScores[currentPillar] === null) {
-          const statusEl = document.getElementById('status' + currentPillar);
+          var statusEl = document.getElementById('status' + currentPillar);
           statusEl.className = 'status-indicator status-pending';
           statusEl.innerHTML = '<span class="dot dot-gray"></span> PENDING';
         }
         currentPillar = null;
-      };
+      }
 
-      window.selectSeverity = function(btn, pillarId, questionIndex, level) {
-        // Clear other selections in this group
-        const group = btn.parentElement;
-        group.querySelectorAll('.severity-btn').forEach(b => {
-          b.className = 'severity-btn';
-        });
-        // Set selected
-        const classMap = { low: 'selected-low', medium: 'selected-medium', high: 'selected-high' };
-        btn.classList.add(classMap[level]);
+      function selectSeverity(btn) {
+        var group = btn.parentElement;
+        group.querySelectorAll('.severity-btn').forEach(function(b) { b.className = 'severity-btn'; });
+        var val = btn.getAttribute('data-val');
+        var map = { low: 'selected-low', medium: 'selected-medium', high: 'selected-high' };
+        btn.classList.add(map[val]);
         
-        // Store selection
-        if (!pillarSelections[pillarId]) pillarSelections[pillarId] = {};
-        pillarSelections[pillarId][questionIndex] = level;
-      };
+        var pId = parseInt(btn.getAttribute('data-pillar'));
+        var qIdx = parseInt(btn.getAttribute('data-q'));
+        if (!pillarSelections[pId]) pillarSelections[pId] = {};
+        pillarSelections[pId][qIdx] = val;
+      }
 
-      window.submitPillar = function() {
+      function submitPillar() {
         if (!currentPillar) return;
+        var questions = pillars[currentPillar].questions;
+        var sel = pillarSelections[currentPillar] || {};
+        var answered = Object.keys(sel).length;
         
-        const questions = pillars[currentPillar].questions;
-        const selections = pillarSelections[currentPillar] || {};
-        const answeredCount = Object.keys(selections).length;
-        
-        if (answeredCount < questions.length) {
+        if (answered < questions.length) {
           alert('Please answer all ' + questions.length + ' questions before submitting.');
           return;
         }
         
-        // Calculate score: low=80-100, medium=40-70, high=10-30 (per question average)
-        let totalScore = 0;
-        for (let i = 0; i < questions.length; i++) {
-          const sel = selections[i];
-          if (sel === 'low') totalScore += 90;
-          else if (sel === 'medium') totalScore += 55;
-          else if (sel === 'high') totalScore += 20;
+        var total = 0;
+        for (var i = 0; i < questions.length; i++) {
+          if (sel[i] === 'low') total += 90;
+          else if (sel[i] === 'medium') total += 55;
+          else total += 20;
         }
-        const avgScore = Math.round(totalScore / questions.length);
-        pillarScores[currentPillar] = avgScore;
+        pillarScores[currentPillar] = Math.round(total / questions.length);
         
-        // Update status
-        const statusEl = document.getElementById('status' + currentPillar);
+        var statusEl = document.getElementById('status' + currentPillar);
         statusEl.className = 'status-indicator status-complete';
         statusEl.innerHTML = '<span class="dot dot-green"></span> COMPLETE';
         
-        // Close assessment
-        document.getElementById('assessmentPanel').classList.remove('visible');
-        document.querySelectorAll('.diag-card').forEach(c => c.classList.remove('active'));
-        
-        // Check if all pillars are complete
-        checkAllComplete();
+        assessmentPanel.classList.remove('visible');
+        document.querySelectorAll('.diag-card').forEach(function(c) { c.classList.remove('active'); });
         currentPillar = null;
-      };
+        
+        checkAllComplete();
+      }
 
       function checkAllComplete() {
-        const allComplete = Object.values(pillarScores).every(s => s !== null);
-        if (allComplete) {
-          calculateOverallScore();
-          document.getElementById('finalCTA').style.display = 'none';
+        if (Object.values(pillarScores).every(function(s) { return s !== null; })) {
+          var scores = Object.values(pillarScores);
+          var overall = Math.round(scores.reduce(function(a,b){return a+b;}, 0) / scores.length);
+          
+          resultsPanel.classList.add('visible');
+          
+          var current = 0;
+          var step = overall / 60;
+          var timer = setInterval(function() {
+            current += step;
+            if (current >= overall) { current = overall; clearInterval(timer); }
+            scoreNumber.textContent = Math.round(current);
+          }, 20);
+          
+          setTimeout(function() {
+            scoreBar.style.width = overall + '%';
+            if (overall >= 70) {
+              scoreBar.style.background = '#4CAF50';
+              recommendationText.textContent = 'Your brand protection posture is relatively strong, but targeted improvements in lower-scoring areas will further reduce your residual risk. Our specialists can help you close the remaining gaps with a tailored enforcement strategy.';
+            } else if (overall >= 40) {
+              scoreBar.style.background = '#FF9800';
+              recommendationText.textContent = 'Your organization shows moderate brand protection maturity with several areas requiring attention. A structured improvement plan addressing your highest-risk pillars will significantly reduce your exposure to brand abuse.';
+            } else {
+              scoreBar.style.background = '#F44336';
+              recommendationText.textContent = 'Your brand faces significant digital risk exposure across multiple dimensions. Immediate remediation is recommended to protect your brand equity, customer trust, and revenue streams from active threats.';
+            }
+          }, 300);
+          
+          resultsPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
       }
 
-      function calculateOverallScore() {
-        const scores = Object.values(pillarScores);
-        const overall = Math.round(scores.reduce((a, b) => a + b, 0) / scores.length);
-        
-        // Animate score
-        const scoreNumber = document.getElementById('scoreNumber');
-        const scoreBar = document.getElementById('scoreBar');
-        const recommendationText = document.getElementById('recommendationText');
-        const resultsPanel = document.getElementById('resultsPanel');
-        
-        resultsPanel.classList.add('visible');
-        
-        // Animate number counting up
-        let current = 0;
-        const target = overall;
-        const duration = 1200;
-        const stepTime = 20;
-        const steps = duration / stepTime;
-        const increment = target / steps;
-        
-        const counter = setInterval(() => {
-          current += increment;
-          if (current >= target) {
-            current = target;
-            clearInterval(counter);
-          }
-          scoreNumber.textContent = Math.round(current);
-        }, stepTime);
-        
-        // Animate bar
-        setTimeout(() => {
-          scoreBar.style.width = target + '%';
-          if (target >= 70) {
-            scoreBar.className = 'score-bar-fill low';
-            recommendationText.textContent = 'Your brand protection posture is relatively strong, but targeted improvements in lower-scoring areas will further reduce your residual risk. Our specialists can help you close the remaining gaps with a tailored enforcement strategy.';
-          } else if (target >= 40) {
-            scoreBar.className = 'score-bar-fill medium';
-            recommendationText.textContent = 'Your organization shows moderate brand protection maturity with several areas requiring attention. A structured improvement plan addressing your highest-risk pillars will significantly reduce your exposure to brand abuse.';
-          } else {
-            scoreBar.className = 'score-bar-fill high-risk';
-            recommendationText.textContent = 'Your brand faces significant digital risk exposure across multiple dimensions. Immediate remediation is recommended to protect your brand equity, customer trust, and revenue streams from active threats.';
-          }
-        }, 300);
-        
-        resultsPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-
-      window.showCTA = function() {
-        const ctaForm = document.getElementById('ctaForm');
+      function showCTA() {
         ctaForm.classList.add('visible');
         ctaForm.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      };
+      }
 
-      window.handleFormSubmit = function(event) {
-        event.preventDefault();
-        let valid = true;
+      function handleFormSubmit(e) {
+        e.preventDefault();
+        var valid = true;
         
-        // Reset errors
-        document.querySelectorAll('.form-error').forEach(e => e.style.display = 'none');
-        document.querySelectorAll('#strategyForm input, #strategyForm textarea').forEach(e => e.style.borderColor = '#D1CFCD');
+        document.querySelectorAll('.form-error').forEach(function(el) { el.style.display = 'none'; });
+        document.querySelectorAll('#strategyForm input, #strategyForm textarea').forEach(function(el) { el.style.borderColor = '#D1CFCD'; });
         
-        // Validate
-        const fullName = document.getElementById('fullName').value.trim();
-        const company = document.getElementById('company').value.trim();
-        const email = document.getElementById('email').value.trim();
-        const message = document.getElementById('message').value.trim();
+        var fullName = document.getElementById('fullName').value.trim();
+        var company = document.getElementById('company').value.trim();
+        var email = document.getElementById('email').value.trim();
+        var message = document.getElementById('message').value.trim();
         
-        if (!fullName) {
-          document.getElementById('nameError').style.display = 'block';
-          document.getElementById('fullName').style.borderColor = '#F44336';
-          valid = false;
-        }
-        if (!company) {
-          document.getElementById('companyError').style.display = 'block';
-          document.getElementById('company').style.borderColor = '#F44336';
-          valid = false;
-        }
-        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-          document.getElementById('emailError').style.display = 'block';
-          document.getElementById('email').style.borderColor = '#F44336';
-          valid = false;
-        }
-        if (!message) {
-          document.getElementById('messageError').style.display = 'block';
-          document.getElementById('message').style.borderColor = '#F44336';
-          valid = false;
-        }
+        if (!fullName) { document.getElementById('nameError').style.display = 'block'; document.getElementById('fullName').style.borderColor = '#F44336'; valid = false; }
+        if (!company) { document.getElementById('companyError').style.display = 'block'; document.getElementById('company').style.borderColor = '#F44336'; valid = false; }
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { document.getElementById('emailError').style.display = 'block'; document.getElementById('email').style.borderColor = '#F44336'; valid = false; }
+        if (!message) { document.getElementById('messageError').style.display = 'block'; document.getElementById('message').style.borderColor = '#F44336'; valid = false; }
         
         if (!valid) return;
         
-        // Show success
         document.getElementById('strategyForm').style.display = 'none';
         document.getElementById('formSuccess').style.display = 'block';
         
-        // Log to console (no backend)
-        console.log('Brand Health Diagnostic - Strategy Review Request:', {
-          fullName,
-          company,
-          email,
-          phone: document.getElementById('phone').value.trim(),
-          message,
-          brandHealthScore: document.getElementById('scoreNumber').textContent,
-          pillarScores: pillarScores,
-          timestamp: new Date().toISOString()
-        });
-      };
+        console.log('Diagnostic submitted:', { fullName: fullName, company: company, email: email, message: message, score: scoreNumber.textContent });
+      }
 
-      // Reset button on success (optional: allow re-submission)
-      document.getElementById('formSuccess').addEventListener('
+      // Event delegation for cards
+      document.getElementById('diagnosticGrid').addEventListener('click', function(e) {
+        var card = e.target.closest('.diag-card');
+        if (card) {
+          var pillarId = parseInt(card.getAttribute('data-pillar'));
+          openAssessment(pillarId);
+        }
+      });
+
+      // Close button
+      document.getElementById('closeAssessmentBtn').addEventListener('click', closeAssessment);
+
+      // Severity buttons (delegated)
+      questionsContainer.addEventListener('click', function(e) {
+        var btn = e.target.closest('.severity-btn');
+        if (btn) selectSeverity(btn);
+      });
+
+      // Submit pillar
+      document.getElementById('submitPillarBtn').addEventListener('click', submitPillar);
+
+      // Show CTA
+      document.getElementById('showCtaBtn').addEventListener('click', showCTA);
+
+      // Form submit
+      document.getElementById('strategyForm').addEventListener('submit', handleFormSubmit);
+    })();
+  </script>
+</section>
